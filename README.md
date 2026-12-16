@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Tradera Ad API](#tradera-ad-api) | `/v2/tradera/ad` | 2 | One Tradera ad. query is the full item URL from search. |
-| [Tradera Search API](#tradera-search-api) | `/v2/tradera/search` | 2 | Auctions and buy-now ads on tradera.com. query is a keyword such as lampa, or a full search URL. page starts at 1 and maps to paging. |
+| [Tradera Ad API](#tradera-ad-api) | `/v2/tradera/ad` | 200 | One Tradera ad. query is the full item URL from search. |
+| [Tradera Search API](#tradera-search-api) | `/v2/tradera/search` | 200 | Auctions and buy-now ads on tradera.com. query is a keyword such as lampa, or a full search URL. page starts at 1 and maps to paging. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One Tradera ad. query is the full item URL from search.
 
-`GET | POST https://api.piloterr.com/v2/tradera/ad` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/tradera/ad` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -150,7 +150,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Auctions and buy-now ads on tradera.com. query is a keyword such as lampa, or a full search URL. page starts at 1 and maps to paging.
 
-`GET | POST https://api.piloterr.com/v2/tradera/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/tradera/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -311,7 +311,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/tradera/ad` **2**, `/v2/tradera/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/tradera/ad` **200**, `/v2/tradera/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Tradera API return?
 
